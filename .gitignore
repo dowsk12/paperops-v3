@@ -1,0 +1,26 @@
+# Ambiente
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Segredos
+.env
+*.pem
+*.key
+
+# Banco local
+*.db
+*.sqlite
+*.sqlite3
+
+# Relatórios gerados
+automation/relatorios/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
